@@ -1,6 +1,6 @@
 install.packages(c("car","lmtest","sandwich","glmnet","pls"))
 
-d<-read.csv("biomedical_lab.csv")
+d<-read.csv("D:/nanditha/Day/0_MU_BMDS/classwork/sem1/biostatistics/labwork/biomedical_lab.csv")
 str(d)
 colSums(is.na(d))
 stopifnot(nrow(d)==160)
